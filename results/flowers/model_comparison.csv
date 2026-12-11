@@ -1,0 +1,3 @@
+Model,Validation Accuracy (%),Test Accuracy (%),Test Loss
+Custom CNN,60.00000238418579,43.75,1.0898858308792114
+MobileNetV2,86.66666746139526,93.75,0.2576814889907837
