@@ -1,0 +1,35 @@
+{
+    "model": "MobileNetV2",
+    "validation_accuracy": 0.9750000238418579,
+    "validation_loss": 0.03128886967897415,
+    "test_accuracy": 0.9756097793579102,
+    "test_loss": 0.06599947065114975,
+    "epochs_completed": 20,
+    "classification_report": {
+        "cats": {
+            "precision": 1.0,
+            "recall": 0.9523809523809523,
+            "f1-score": 0.975609756097561,
+            "support": 21.0
+        },
+        "dogs": {
+            "precision": 0.9523809523809523,
+            "recall": 1.0,
+            "f1-score": 0.975609756097561,
+            "support": 20.0
+        },
+        "accuracy": 0.975609756097561,
+        "macro avg": {
+            "precision": 0.9761904761904762,
+            "recall": 0.9761904761904762,
+            "f1-score": 0.975609756097561,
+            "support": 41.0
+        },
+        "weighted avg": {
+            "precision": 0.9767711962833915,
+            "recall": 0.975609756097561,
+            "f1-score": 0.975609756097561,
+            "support": 41.0
+        }
+    }
+}

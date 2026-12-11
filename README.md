@@ -1,19 +1,16 @@
-# Convolutional Neural Networks (CNN)
+## Dataset Setup
 
-A deep learning project based on the National Immersion
-Program at NIT Goa, June 2025.
+Download the Cats vs Dogs dataset from:
 
-## Models
+[ML Datasets](https://drive.google.com/drive/folders/1sGDnZr535M2pswi_bl-izQ7utaGY5bQi?usp=drive_link)
 
-- Cats vs Dogs Image Classification
-- Flower Image Classification
+Place the dataset inside:
 
-## Technologies
+datasets/cats_vs_dogs/
 
-- Python
-- TensorFlow
-- Keras
-- NumPy
-- Matplotlib
-- Scikit-learn
-- Google Colab
+The folder must contain two subfolders:
+- cats/
+- dogs/
+
+Open notebooks/01_Cats_vs_Dogs_CNN.ipynb
+and run the notebook cells in order.
