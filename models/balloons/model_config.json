@@ -1,0 +1,24 @@
+{
+    "model": "Mask R-CNN",
+    "backbone": "ResNet-50 FPN",
+    "framework": "PyTorch",
+    "classes": [
+        "background",
+        "balloon"
+    ],
+    "num_classes": 2,
+    "epochs": 12,
+    "seed": 42,
+    "training_images": 48,
+    "validation_images": 13,
+    "test_images": 13,
+    "preprocessing_max_size": 640,
+    "model_min_size": 400,
+    "model_max_size": 640,
+    "test_metrics": {
+        "Box mAP": 0.5702173709869385,
+        "Box mAP50": 0.7099957466125488,
+        "Mask mAP": 0.6187986731529236,
+        "Mask mAP50": 0.6971418261528015
+    }
+}

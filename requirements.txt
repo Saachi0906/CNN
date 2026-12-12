@@ -5,3 +5,7 @@ matplotlib
 scikit-learn
 Pillow
 jupyter
+torch
+torchvision
+torchmetrics
+pycocotools
